@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Native splash screen - seamlessly transitions to Flutter SplashView -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Solid dark blue background (MUST match Flutter SplashView gradient start) -->
+    <item android:drawable="@color/launch_bg" />
+</layer-list>

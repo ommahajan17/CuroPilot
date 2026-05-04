@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "435609901360",
+    "project_id": "curopilot-healthcare",
+    "storage_bucket": "curopilot-healthcare.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:435609901360:android:afeb7c437b4806c6e6d0f5",
+        "android_client_info": {
+          "package_name": "com.example.curopilot_healthcare"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAugYm-svHlg5bbhD_HJSmEzokXQ3gIZcQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

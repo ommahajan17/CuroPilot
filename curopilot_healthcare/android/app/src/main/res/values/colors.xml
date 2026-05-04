@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Native splash background - MUST match Flutter SplashView background -->
+    <color name="launch_bg">#0F2A5F</color>
+	<color name="ic_launcher_background">#0F2A5F</color>
+</resources>
